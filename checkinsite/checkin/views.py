@@ -8,3 +8,6 @@ def home(request):
 def users(request):
     items = User.objects.all()
     return render(request, "users.html", {"users": items})
+
+def login(request):
+    return render(request, "login.html")

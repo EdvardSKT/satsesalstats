@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block open_content %}
+<br> <br>
+<form method="post">
+    {% csrf_token %}
+    <div class="form-row align-items-center">
+
+        <div class="col-auto">
+            <label class="sr-only" for="inlineFormInputGroup">Username</label>
+            <div class="input-group mb-2">
+                <div class="input-group-prepend">
+                <div class="input-group-text">@</div>
+                </div>
+                <input type="username" class="form-control" id="inlineFormInputGroup" placeholder="Brukernavn">
+            </div>
+        </div>
+
+        <div class="col-auto">
+            <label class="sr-only" for="inlineFormInput">Password</label>
+            <input type="password" class="form-control mb-2" id="inlineFormInput" placeholder="passord123">
+        </div>
+
+        <div class="col-auto">
+            <button type="submit" class="btn btn-primary mb-2">Login</button>
+        </div>
+
+    </div>
+</form>
+{% endblock %}
+
